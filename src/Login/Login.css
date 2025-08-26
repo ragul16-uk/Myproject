@@ -1,0 +1,69 @@
+h1{
+    color: aliceblue;
+}
+p{
+    color: aliceblue;
+}
+.forget{
+    color: aliceblue;
+}
+
+.background{
+    height: 100vh;
+    width: 100vw;
+    background: url(https://img.freepik.com/free-photo/black-friday-elements-assortment_23-2149074076.jpg?t=st=1725442135~exp=1725445735~hmac=d07c677239cfebf2b3db78ce1d91555a9f6b8aea9335f64fded5c558e180c76b&w=2000);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.wrapper{
+    border: 1px solid;
+    width: fit-content;
+    padding: 30px;
+    border-radius: 30px;
+    background: transparent;
+    backdrop-filter: blur(3px);
+    box-shadow: 2px 4px 8px;
+    position: relative;
+    left: 20%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.login-form{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+
+}
+
+.input-box svg{
+    position: relative;
+    right: 10%;
+    top: 4px;
+}
+
+.input-box input{
+    border: 1px solid #fff;
+    background: transparent;
+    padding: 5px 10px;
+    border-radius: 25px;
+    height: 40px;
+    width: 250px;
+
+}
+
+button[type = 'submit']{
+    height: 30px;
+    background: transparent;
+    border-radius: 25px;
+    width: 200px;
+    position: relative;
+    left: 13%;
+}
+
+button[type = 'submit']:hover{
+    background: #fff;
+    border: none;
+    box-shadow: 3px 6px 8px #615454;
+}
